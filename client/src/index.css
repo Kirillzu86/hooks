@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* === КАСТОМНЫЕ КОМПОНЕНТЫ === */
+@layer components {
+  .app-container {
+    @apply min-h-screen bg-gradient-to-br from-slate-50 via-gray-50 to-slate-100 flex flex-col md:flex-row;
+  }
+
+  .sidebar {
+    @apply bg-white shadow-lg border-r border-gray-200 w-64 max-h-screen overflow-y-auto;
+  }
+
+  .card-wrapper {
+    @apply flex-1 flex justify-center items-center p-6 md:p-8 lg:p-12;
+  }
+
+  .crypto-card {
+    @apply transform transition-all duration-300 hover:scale-105 hover:shadow-2xl;
+  }
+
+  .price-text {
+    @apply text-2xl font-bold text-green-600;
+  }
+
+  .loading-spinner {
+    @apply flex justify-center items-center min-h-64;
+  }
+}
+
+/* === АДАПТИВНОСТЬ === */
+/* @media (max-width: 768px) {
+  .app-container {
+    @apply flex-col;
+  }
+
+  .sidebar {
+    @apply w-full h-auto max-h-64 overflow-y-auto;
+  }
+
+  .card-wrapper {
+    @apply p-4;
+  }
+} */
